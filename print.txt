@@ -1,0 +1,17 @@
+BWE:
+
+start {BWE}
+=BWE
+BWEprint={Запуск гибридного ядра BWE...}
+pbwe=Hello from BWE!=p
+BWE=
+
+byee:
+
+start {byee}
+=ByE
+BYEprint={Привет, мир!}
+ByE=
+
+
+
